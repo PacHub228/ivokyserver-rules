@@ -1,0 +1,2 @@
+# ivokyserver-rules
+Правила сервера
